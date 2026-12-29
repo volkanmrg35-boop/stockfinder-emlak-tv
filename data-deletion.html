@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kullanıcı Verilerinin Silinmesi (Data Deletion) — StockFinder Emlak TV</title>
+  <style>
+    :root { --bg:#081020; --card:#0f1c33; --border:#1e3254; --text:#f1f5f9; --muted:#94a3b8; --gold:#f5b041; --sky:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:#081020; color:var(--text); line-height:1.7; }
+    .wrap { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:24px; }
+    header a { color:var(--sky); text-decoration:none; font-size:.9rem; margin-left:10px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:18px; }
+    h1 { margin:0 0 6px; font-size:1.55rem; color:#fff; }
+    h2 { margin:22px 0 8px; font-size:1.12rem; color:var(--gold); }
+    p, li { color:#cbd5e1; font-size:.95rem; }
+    ol { padding-left:20px; }
+    a { color:var(--sky); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <strong style="color:#f5b041;">StockFinder Emlak TV</strong>
+      <nav>
+        <a href="./index.html">Ana Sayfa</a>
+        <a href="./terms.html">Kullanım Şartları</a>
+        <a href="./privacy.html">Gizlilik Politikası</a>
+        <a href="./data-deletion.html">Veri Silme</a>
+      </nav>
+    </header>
+
+    <article class="card">
+      <h1>Kullanıcı Verilerinin Silinmesi / User Data Deletion Instructions</h1>
+      <p style="color:#94a3b8;font-size:.86rem;">StockFinder Emlak TV — Emlak Masası TV (emlakmasasitv@gmail.com)</p>
+
+      <h2>1. Platform Bağlantısını Kaldırma (OAuth İptali)</h2>
+      <ol>
+        <li><strong>Facebook / Instagram:</strong> Facebook Ayarları → <em>İşletme Entegrasyonları</em> bölümünden <strong>Emlak Masası TV Yorum Merkezi</strong> uygulamasını kaldırın.</li>
+        <li><strong>Threads:</strong> Threads Ayarları → <em>Hesap → Web sitesi izinleri</em> bölümünden uygulama erişimini iptal edin.</li>
+        <li><strong>TikTok:</strong> TikTok Ayarları → <em>Güvenlik → Uygulama izinlerini yönet</em> bölümünden <strong>StockFinder Emlak TV</strong> erişimini kaldırın.</li>
+        <li><strong>YouTube / Google:</strong> <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Hesap İzinleri</a> sayfasından <strong>StockFinder-EmlakTV</strong> erişimini kaldırın.</li>
+      </ol>
+
+      <h2>2. Yerel Şifreli Verilerin Silinmesi</h2>
+      <p>
+        StockFinder Emlak TV hiçbir kullanıcı verisini uzak bir sunucuda tutmaz; tüm OAuth tokenları yalnızca bilgisayarınızdaki şifreli
+        yerel depoda (<code>%APPDATA%\stockfinder-emlak</code> ve <code>E:\StockFinder\Memory\</code>) saklanır. Uygulamayı kaldırdığınızda veya
+        bu klasördeki yapılandırma/şifreli depo dosyalarını sildiğinizde tüm yerel veriler kalıcı olarak yok edilir.
+      </p>
+
+      <h2>3. E-posta ile Doğrulama Talebi</h2>
+      <p>
+        Herhangi bir veri silme sorusu veya teyidi için <a href="mailto:emlakmasasitv@gmail.com">emlakmasasitv@gmail.com</a> adresine
+        <strong>"Veri Silme Talebi / Data Deletion Request"</strong> konu başlığıyla ulaşabilirsiniz. Talepler en geç 48 saat içinde yanıtlanır.
+      </p>
+    </article>
+  </div>
+</body>
+</html>

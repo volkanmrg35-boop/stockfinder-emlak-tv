@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası (Privacy Policy) — StockFinder Emlak TV</title>
+  <style>
+    :root { --bg:#081020; --card:#0f1c33; --border:#1e3254; --text:#f1f5f9; --muted:#94a3b8; --gold:#f5b041; --sky:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:#081020; color:var(--text); line-height:1.7; }
+    .wrap { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:24px; }
+    header a { color:var(--sky); text-decoration:none; font-size:.9rem; margin-left:10px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:18px; }
+    h1 { margin:0 0 6px; font-size:1.55rem; color:#fff; }
+    h2 { margin:22px 0 8px; font-size:1.12rem; color:var(--gold); }
+    p, li { color:#cbd5e1; font-size:.95rem; }
+    ul { padding-left:20px; }
+    .meta { color:var(--muted); font-size:.86rem; }
+    a { color:var(--sky); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <strong style="color:#f5b041;">StockFinder Emlak TV</strong>
+      <nav>
+        <a href="./index.html">Ana Sayfa</a>
+        <a href="./terms.html">Kullanım Şartları</a>
+        <a href="./privacy.html">Gizlilik Politikası</a>
+        <a href="./data-deletion.html">Veri Silme</a>
+      </nav>
+    </header>
+
+    <article class="card">
+      <h1>Gizlilik Politikası / Privacy Policy</h1>
+      <p class="meta">Son Güncelleme / Last Updated: 29 Aralık 2026 · Veri Sorumlusu / Data Controller: Emlak Masası TV (emlakmasasitv@gmail.com)</p>
+
+      <h2>1. Hangi Verilere Erişiyoruz?</h2>
+      <p>StockFinder Emlak TV yalnızca kullanıcının açık OAuth 2.0 onayı verdiği sosyal medya hesaplarının aşağıdaki teknik verilerine erişir:</p>
+      <ul>
+        <li><strong>TikTok API:</strong> Temel profil kimliği (<code>user.info.basic</code>: <code>open_id</code>, görünen ad, kullanıcı adı, profil resmi) ve kullanıcının seçtiği video dosyalarını TikTok <em>Creator Inbox</em> taslak kutusuna yükleme yetkisi (<code>video.upload</code>).</li>
+        <li><strong>YouTube API Hizmetleri:</strong> Kanal kimliği ve temel istatistikleri, video yükleme/zamanlama (<code>youtube.upload</code>), yorum okuma/yanıtlama (<code>youtube.force-ssl</code>) ve kanal performans raporları (<code>yt-analytics.readonly</code>). Google Gizlilik Politikası için: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</li>
+        <li><strong>Meta (Facebook &amp; Instagram) Graph API:</strong> Yönetici yetkisine sahip olunan Facebook Sayfası ve bağlı Instagram İşletme hesabının kimliği, yatay video ve dikey Reels yükleme/zamanlama, yorum okuma/yanıtlama ve içerik erişim/izlenme istatistikleri.</li>
+        <li><strong>Threads API:</strong> Bağlı Threads hesabının profil kimliği, gönderi paylaşımı, yanıt yönetimi ve etkileşim istatistikleri.</li>
+      </ul>
+
+      <h2>2. Veriler Nerede ve Nasıl Saklanır?</h2>
+      <ul>
+        <li><strong>Tamamen Yerel Saklama (Local-First):</strong> StockFinder Emlak TV bulut tabanlı bir kullanıcı veritabanı işletmez. Tüm OAuth erişim ve yenileme tokenları (<code>access_token</code>, <code>refresh_token</code>) ile uygulama gizli anahtarları yalnızca kullanıcının kendi Windows bilgisayarında <strong>Windows DPAPI (Electron safeStorage)</strong> ile şifrelenerek saklanır.</li>
+        <li><strong>Log Güvenliği:</strong> Gizli anahtarlar ve erişim tokenları hiçbir log dosyasına veya açık metin raporuna yazılmaz.</li>
+        <li><strong>Üçüncü Taraflarla Paylaşım Yoktur:</strong> Elde edilen hiçbir kullanıcı veya kanal verisi satılmaz, reklam ağlarıyla paylaşılmaz veya yapay zekâ modeli eğitimi için üçüncü taraflara aktarılmaz.</li>
+      </ul>
+
+      <h2>3. Veri Saklama Süresi ve Silme / Erişim İptali</h2>
+      <p>
+        Erişim tokenları yalnızca kullanıcının bağlantıyı sürdürdüğü süre boyunca yerel makinede tutulur. Kullanıcı dilediği anda bağlı platformların
+        hesap ayarlarından (ör. <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Güvenlik Ayarları</a>,
+        Facebook İşletme Entegrasyonları, TikTok Uygulama İzinleri) erişimi iptal edebilir veya <a href="./data-deletion.html">Veri Silme Talimatları</a>
+        sayfasını takip ederek yerel kayıtları tamamen silebilir.
+      </p>
+
+      <h2>4. English Summary of Privacy Policy</h2>
+      <p>
+        StockFinder Emlak TV accesses only the authorized account data explicitly granted via OAuth 2.0 on TikTok (<code>user.info.basic</code>,
+        <code>video.upload</code>), YouTube, Facebook, Instagram, and Threads. All credentials, OAuth tokens, and scheduling metadata are stored strictly
+        locally on the operator's Windows workstation using Windows DPAPI encryption (<code>safeStorage</code>). We do not operate a remote database of user
+        credentials, nor do we sell, rent, or transfer platform data to third parties. To revoke access or delete local data at any time, follow the
+        instructions at <a href="./data-deletion.html">Data Deletion Instructions</a> or email
+        <a href="mailto:emlakmasasitv@gmail.com">emlakmasasitv@gmail.com</a>.
+      </p>
+    </article>
+  </div>
+</body>
+</html>
